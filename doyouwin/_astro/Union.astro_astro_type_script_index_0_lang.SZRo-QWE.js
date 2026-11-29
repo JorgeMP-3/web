@@ -1,0 +1,1 @@
+import{f as e,g as t,i as n,n as r,p as i,r as a}from"./movimiento.Dz2EJ1R0.js";var o=document.querySelector(`[data-confluencia]`);if(o){let s=t.matchMedia(),c=()=>s.add(`${n} and ${r}`,()=>{a.dibujar(o)});c(),e(i,()=>{s.revert(),c()},150,`dibujar`)}

@@ -1,0 +1,1 @@
+import{g as e,n as t}from"./movimiento.Dz2EJ1R0.js";e.matchMedia().add(t,()=>{for(let t of e.utils.toArray(`[data-canales-fila]`)){let n=Number(t.dataset.sentido);e.fromTo(t,{xPercent:n<0?0:-33},{xPercent:n<0?-33:0,ease:`none`,scrollTrigger:{trigger:t,start:`top bottom`,end:`bottom top`,scrub:.4}})}});
