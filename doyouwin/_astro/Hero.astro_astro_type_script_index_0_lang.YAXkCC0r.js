@@ -1,0 +1,1 @@
+import"./hero.lju4rXRO.js";

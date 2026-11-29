@@ -1,1 +1,0 @@
-import{g as e,m as t,n}from"./movimiento.Dz2EJ1R0.js";e.matchMedia().add(n,()=>{let n=e.utils.toArray(`[data-frase]`).map(n=>{let r=t.create(n,{type:`words`});return e.fromTo(r.words,{opacity:.12},{opacity:1,stagger:.1,ease:`none`,scrollTrigger:{trigger:n,start:`top 80%`,end:`bottom 45%`,scrub:!0}}),r});return()=>n.forEach(e=>e.revert())});

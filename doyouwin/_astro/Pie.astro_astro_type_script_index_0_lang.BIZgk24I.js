@@ -1,1 +1,0 @@
-import{g as e,m as t,n}from"./movimiento.Dz2EJ1R0.js";e.matchMedia().add(n,()=>{let n=document.querySelector(`[data-pie-lema]`),r=t.create(n,{type:`chars`});return e.fromTo(r.chars,{yPercent:110},{yPercent:0,stagger:.03,ease:`power3.out`,scrollTrigger:{trigger:n,start:`top bottom`,end:`bottom 92%`,scrub:.8}}),()=>r.revert()});

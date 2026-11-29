@@ -1,0 +1,1 @@
+function e(e){e.querySelectorAll(`img[data-src]`).forEach(e=>{e.dataset.srcset&&(e.srcset=e.dataset.srcset),e.src=e.dataset.src,e.removeAttribute(`data-src`),e.removeAttribute(`data-srcset`)})}export{e as t};

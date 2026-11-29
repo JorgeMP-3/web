@@ -1,1 +1,0 @@
-import{g as e,n as t}from"./movimiento.Dz2EJ1R0.js";e.matchMedia().add(t,()=>{for(let t of e.utils.toArray(`[data-semanas]`))e.fromTo(t.querySelectorAll(`[data-semana]`),{backgroundColor:`rgb(0 0 0 / 0.1)`,scale:.6},{backgroundColor:`#fbbe0a`,scale:1,duration:.35,ease:`back.out(2)`,stagger:.028,clearProps:`all`,scrollTrigger:{trigger:t,start:`top 75%`,once:!0}})});

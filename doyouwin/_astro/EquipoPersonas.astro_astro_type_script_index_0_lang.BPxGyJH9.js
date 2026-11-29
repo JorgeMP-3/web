@@ -1,0 +1,1 @@
+import{n as e,y as t}from"./movimiento.CPwwRcFO.js";var n=document.querySelector(`[data-equipo-barra]`);n&&t.matchMedia().add(e,()=>{t.from(n.querySelectorAll(`[data-equipo-tramo]`),{scaleX:0,duration:.9,stagger:.25,ease:`expo.out`,scrollTrigger:{trigger:n,start:`top 85%`,once:!0}})});

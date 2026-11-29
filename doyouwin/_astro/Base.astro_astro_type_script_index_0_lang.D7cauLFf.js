@@ -1,1 +1,0 @@
-import{a as e,c as t,l as n,s as r}from"./movimiento.Dz2EJ1R0.js";n(),r(),e(),t();
